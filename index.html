@@ -7,7 +7,7 @@
 <meta name="description" content="2026.11.20–25 普拉亚卡门之行：周边洞穴、天然井、遗址、海岛景点与酒店内活动，按天排进行程，两人共同编辑。">
 <meta name="theme-color" content="#1fa9a6">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="./styles.css?v=20261112a">
+<link rel="stylesheet" href="./styles.css?v=20261129a">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -37,6 +37,8 @@
   <symbol id="p-champagne" viewBox="0 0 24 24"><path d="M9 3h6l-.5 7a2.5 2.5 0 0 1-5 0z"/><path d="M12 13v7M9 20h6"/><circle cx="18.5" cy="5" r=".8"/><circle cx="19.5" cy="8.5" r=".8"/><circle cx="16.5" cy="7.5" r=".8"/></symbol>
   <symbol id="p-game" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/><path d="M12 3v2M21 12h-2"/></symbol>
   <symbol id="p-brunch" viewBox="0 0 24 24"><path d="M4 13h16"/><path d="M5 13a7 7 0 0 1 14 0"/><path d="M12 6V4"/><path d="M17 3l.5 1.5L19 5l-1.5.5L17 7l-.5-1.5L15 5l1.5-.5z"/><path d="M4 17h16M6 20h12"/></symbol>
+  <symbol id="p-coffee" viewBox="0 0 24 24"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/><path d="M4 21.5h13"/></symbol>
+  <symbol id="p-bed" viewBox="0 0 24 24"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7"/><path d="M3 15h18M7 9V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/><path d="M3 18v2M21 18v2"/></symbol>
   <symbol id="p-umbrella" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 18 0z"/><path d="M12 12v8a2 2 0 0 0 4 0"/><path d="M12 3v1M7 12c0-4 2-7 5-9 3 2 5 5 5 9"/></symbol>
 </svg>
 
@@ -115,6 +117,7 @@
       <div class="plan-actions">
         <button class="btn primary" data-act="suggest" data-preset="light">推荐：酒店为主</button>
         <button class="btn" data-act="suggest" data-preset="full">推荐：多出去玩</button>
+        <button class="btn" data-act="fill-meals">补全三餐</button>
         <button class="btn" data-act="copy-plan">复制为文字</button>
         <button class="btn danger" data-act="clear">清空</button>
       </div>
@@ -139,9 +142,9 @@
     <!-- 酒店 -->
     <section class="view" data-view="hotel" id="view-hotel" hidden>
       <header class="page-head">
-        <div><h1>酒店里的玩法</h1><p class="lede">成人全包，泳池、海滩、餐厅、演出都在房费里。下面每一块都可以点「加入」排进某一天；长按或点「官方页面」看酒店的照片和最新安排。</p></div>
+        <div><h1>酒店里的玩法</h1><p class="lede">成人全包，泳池、海滩、餐厅、演出都在房费里。餐厅可以排进某一天的早餐、午餐或晚餐，活动可以排进上午、下午或晚上；点「官方页面」看酒店的照片和最新安排。</p></div>
       </header>
-      <div class="htiles" id="hotel-tiles"></div>
+      <div id="hotel-tiles"></div>
       <div class="card-head" style="margin-top:30px"><h2 class="card-title">详细说明</h2><span class="sub">Impression 是 Secrets Moxché 旁边的「酒店中的酒店」，可用隔壁 Secrets 的全部设施；专属管家 7:00–23:00 在 WhatsApp 上随叫随到。标 <span class="ex">含</span> 的已在房费里，标 <span class="ex">加价</span> 的要另付。</span></div>
       <div class="hotel-grid">
         <div class="hblock"><h3>晚餐（18:00–23:00，都要预订）</h3><ul>
@@ -233,6 +236,6 @@
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script type="module" src="./app.js?v=20261112a"></script>
+<script type="module" src="./app.js?v=20261129a"></script>
 </body>
 </html>
